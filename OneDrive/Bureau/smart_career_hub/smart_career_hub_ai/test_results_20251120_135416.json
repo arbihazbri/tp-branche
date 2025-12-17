@@ -1,0 +1,437 @@
+﻿{
+    "timestamp":  {
+                      "value":  "\/Date(1763643256077)\/",
+                      "DisplayHint":  2,
+                      "DateTime":  "Thursday, November 20, 2025 1:54:16 PM"
+                  },
+    "tests_executes":  0,
+    "tests_reussis":  0,
+    "details":  {
+                    "batch_analysis":  {
+                                           "failed":  2,
+                                           "metadata":  {
+                                                            "timestamp":  "2025-11-20T13:54:01.255607"
+                                                        },
+                                           "processed":  2,
+                                           "results":  [
+                                                           {
+                                                               "application_id":  1,
+                                                               "error":  "\u0027str\u0027 object has no attribute \u0027get\u0027",
+                                                               "status":  "error"
+                                                           },
+                                                           {
+                                                               "application_id":  2,
+                                                               "error":  "\u0027str\u0027 object has no attribute \u0027get\u0027",
+                                                               "status":  "error"
+                                                           }
+                                                       ],
+                                           "success":  true,
+                                           "successful":  0
+                                       },
+                    "data_validation":  {
+                                            "metadata":  {
+                                                             "timestamp":  "2025-11-20T13:54:01.230084"
+                                                         },
+                                            "success":  true,
+                                            "validation_result":  {
+                                                                      "errors":  [
+
+                                                                                 ],
+                                                                      "is_valid":  true,
+                                                                      "score":  1.0,
+                                                                      "warnings":  [
+
+                                                                                   ]
+                                                                  },
+                                            "validation_type":  "candidate"
+                                        },
+                    "profile_analysis":  null,
+                    "health":  {
+                                   "active_models":  8,
+                                   "models_loaded":  {
+                                                         "candidate_matcher":  true,
+                                                         "data_validator":  true,
+                                                         "fraud_detector":  true,
+                                                         "nlp_processor":  true,
+                                                         "profile_analyzer":  true,
+                                                         "report_generator":  true,
+                                                         "skill_extractor":  true,
+                                                         "text_analyzer":  true
+                                                     },
+                                   "service":  "Smart Career Hub AI",
+                                   "status":  "healthy",
+                                   "total_models":  8,
+                                   "version":  "2.0.0"
+                               },
+                    "report_generation":  {
+                                              "metadata":  {
+                                                               "candidate_id":  1,
+                                                               "offre_id":  1,
+                                                               "timestamp":  "2025-11-20T13:54:01.197472"
+                                                           },
+                                              "model_used":  "IA",
+                                              "report":  {
+                                                             "actionable_insights":  [
+                                                                                         "🎯 Candidat très aligné - Priorité haute"
+                                                                                     ],
+                                                             "comparative_analysis":  {
+                                                                                          "gap_analysis":  {
+                                                                                                               "development_areas":  [
+                                                                                                                                         "Leadership technique"
+                                                                                                                                     ],
+                                                                                                               "major_gaps":  [
+
+                                                                                                                              ],
+                                                                                                               "minor_gaps":  [
+                                                                                                                                  "Formation spécifique à prévoir"
+                                                                                                                              ]
+                                                                                                           },
+                                                                                          "potential_assessment":  "ÉLEVÉ",
+                                                                                          "time_to_productivity":  "3-6 mois",
+                                                                                          "training_needs":  [
+                                                                                                                 "Formation architecture cloud",
+                                                                                                                 "Développement leadership"
+                                                                                                             ]
+                                                                                      },
+                                                             "cultural_fit":  {
+                                                                                  "adaptability_score":  0.7,
+                                                                                  "cultural_risks":  [
+
+                                                                                                     ],
+                                                                                  "team_fit":  "BON FIT",
+                                                                                  "values_alignment":  "ALIGNÉ",
+                                                                                  "work_style_compatibility":  "COMPATIBLE"
+                                                                              },
+                                                             "executive_summary":  {
+                                                                                       "key_strengths":  [
+                                                                                                             "Compétence Java très recherchée",
+                                                                                                             "Compétence Spring Boot très recherchée",
+                                                                                                             "Compétence Microservices très recherchée"
+                                                                                                         ],
+                                                                                       "main_concerns":  [
+                                                                                                             "Vérification expérience spécifique",
+                                                                                                             "Adaptation équipe à confirmer"
+                                                                                                         ],
+                                                                                       "overall_assessment":  "Excellent - Très bon fit",
+                                                                                       "recommendation":  "🌟 RECOMMANDÉ - Programmer entretien urgent",
+                                                                                       "summary_score":  0.82,
+                                                                                       "urgency_level":  "ÉLEVÉE"
+                                                                                   },
+                                                             "interview_recommendations":  {
+                                                                                               "behavioral_questions":  [
+                                                                                                                            "Comment gérez-vous les délais serrés?",
+                                                                                                                            "Pouvez-vous donner un exemple de résolution de problème complexe?",
+                                                                                                                            "Comment travaillez-vous en équipe?"
+                                                                                                                        ],
+                                                                                               "cultural_questions":  [
+                                                                                                                          "Qu\u0027est-ce qui vous motive dans votre travail?",
+                                                                                                                          "Comment vous adaptez-vous aux changements?",
+                                                                                                                          "Quelle est votre philosophie de travail?"
+                                                                                                                      ],
+                                                                                               "red_flag_questions":  [
+                                                                                                                          "Pouvez-vous expliquer cette période entre deux emplois?",
+                                                                                                                          "Comment justifiez-vous cette évolution de carrière?"
+                                                                                                                      ],
+                                                                                               "strength_based_questions":  [
+                                                                                                                                "Pouvez-vous développer sur votre expérience en architecture?",
+                                                                                                                                "Comment avez-vous géré ce projet complexe?"
+                                                                                                                            ],
+                                                                                               "technical_questions":  [
+                                                                                                                           "Pouvez-vous décrire votre expérience avec Java Spring Boot?",
+                                                                                                                           "Comment gérez-vous les performances des applications?",
+                                                                                                                           "Quelle est votre approche pour les tests unitaires?"
+                                                                                                                       ]
+                                                                                           },
+                                                             "metadata":  {
+                                                                              "candidate_id":  1,
+                                                                              "generated_at":  "2025-11-20T13:54:01.197472",
+                                                                              "offre_id":  1,
+                                                                              "report_id":  "RAPPORT_20251120_135401",
+                                                                              "report_type":  "COMPREHENSIVE_ANALYSIS"
+                                                                          },
+                                                             "risk_assessment":  {
+                                                                                     "adaptation_risk":  "FAIBLE",
+                                                                                     "cultural_risk":  "FAIBLE",
+                                                                                     "overall_risk_level":  "FAIBLE",
+                                                                                     "performance_risk":  "MOYEN",
+                                                                                     "retention_risk":  "FAIBLE"
+                                                                                 },
+                                                             "scoring_breakdown":  {
+                                                                                       "cultural_fit_score":  0,
+                                                                                       "experience_score":  0,
+                                                                                       "overall_score":  0.82,
+                                                                                       "potential_score":  0,
+                                                                                       "technical_skills_score":  0,
+                                                                                       "weighting_explanation":  "Scores calculés basés sur l\u0027alignement avec les exigences du poste"
+                                                                                   },
+                                                             "technical_analysis":  {
+                                                                                        "experience_evaluation":  {
+                                                                                                                      "level":  "JUNIOR",
+                                                                                                                      "progression":  "PROGRESSION NORMALE",
+                                                                                                                      "relevance":  "ÉLEVÉE"
+                                                                                                                  },
+                                                                                        "skills_match":  {
+                                                                                                             "additional_skills":  [
+                                                                                                                                       "Microservices",
+                                                                                                                                       "SQL",
+                                                                                                                                       "Spring Boot",
+                                                                                                                                       "Docker",
+                                                                                                                                       "Java"
+                                                                                                                                   ],
+                                                                                                             "match_percentage":  0.0,
+                                                                                                             "matching_skills":  [
+
+                                                                                                                                 ],
+                                                                                                             "missing_skills":  [
+                                                                                                                                    "java",
+                                                                                                                                    "spring"
+                                                                                                                                ]
+                                                                                                         },
+                                                                                        "technical_gaps":  [
+                                                                                                               "Formation complémentaire possible"
+                                                                                                           ]
+                                                                                    }
+                                                         },
+                                              "success":  true
+                                          },
+                    "matching":  {
+                                     "count":  3,
+                                     "metadata":  {
+                                                      "candidates_processed":  3,
+                                                      "offre_id":  1,
+                                                      "timestamp":  "2025-11-20T13:54:01.123041"
+                                                  },
+                                     "model_used":  "IA",
+                                     "results":  [
+                                                     {
+                                                         "candidate_id":  1,
+                                                         "details":  {
+                                                                         "compatibility_score":  0.433,
+                                                                         "experience_match":  0.7,
+                                                                         "skill_match":  0.0
+                                                                     },
+                                                         "match_score":  0.122,
+                                                         "recommendation":  "❌ Match faible - Non recommandé",
+                                                         "strengths":  [
+                                                                           "Profil adaptable",
+                                                                           "Potentiel de croissance"
+                                                                       ],
+                                                         "weaknesses":  [
+                                                                            "Compétences manquantes: docker, aws"
+                                                                        ]
+                                                     },
+                                                     {
+                                                         "candidate_id":  3,
+                                                         "details":  {
+                                                                         "compatibility_score":  0.433,
+                                                                         "experience_match":  0.7,
+                                                                         "skill_match":  0.0
+                                                                     },
+                                                         "match_score":  0.097,
+                                                         "recommendation":  "❌ Match faible - Non recommandé",
+                                                         "strengths":  [
+                                                                           "Profil adaptable",
+                                                                           "Potentiel de croissance"
+                                                                       ],
+                                                         "weaknesses":  [
+                                                                            "Compétences manquantes: docker, aws"
+                                                                        ]
+                                                     },
+                                                     {
+                                                         "candidate_id":  2,
+                                                         "details":  {
+                                                                         "compatibility_score":  0.3,
+                                                                         "experience_match":  0.7,
+                                                                         "skill_match":  0.0
+                                                                     },
+                                                         "match_score":  0.06,
+                                                         "recommendation":  "❌ Match faible - Non recommandé",
+                                                         "strengths":  [
+                                                                           "Profil adaptable",
+                                                                           "Potentiel de croissance"
+                                                                       ],
+                                                         "weaknesses":  [
+                                                                            "Compétences manquantes: docker, aws"
+                                                                        ]
+                                                     }
+                                                 ],
+                                     "skill_analysis":  {
+                                                            "analysis_confidence":  0.85,
+                                                            "experience_level":  "senior",
+                                                            "preferred_skills":  [
+
+                                                                                 ],
+                                                            "required_skills":  [
+                                                                                    {
+                                                                                        "category":  "programming_languages",
+                                                                                        "confidence":  0.8,
+                                                                                        "skill":  "java"
+                                                                                    },
+                                                                                    {
+                                                                                        "category":  "frameworks",
+                                                                                        "confidence":  0.8,
+                                                                                        "skill":  "spring"
+                                                                                    },
+                                                                                    {
+                                                                                        "category":  "frameworks",
+                                                                                        "confidence":  0.8,
+                                                                                        "skill":  "spring boot"
+                                                                                    },
+                                                                                    {
+                                                                                        "category":  "cloud_platforms",
+                                                                                        "confidence":  0.6,
+                                                                                        "skill":  "aws"
+                                                                                    },
+                                                                                    {
+                                                                                        "category":  "cloud_platforms",
+                                                                                        "confidence":  0.6,
+                                                                                        "skill":  "docker"
+                                                                                    },
+                                                                                    {
+                                                                                        "category":  "cloud_platforms",
+                                                                                        "confidence":  0.6,
+                                                                                        "skill":  "kubernetes"
+                                                                                    },
+                                                                                    {
+                                                                                        "category":  "tools_methodologies",
+                                                                                        "confidence":  0.6,
+                                                                                        "skill":  "microservices"
+                                                                                    }
+                                                                                ],
+                                                            "soft_skills_required":  [
+
+                                                                                     ],
+                                                            "technologies_mentioned":  [
+
+                                                                                       ]
+                                                        },
+                                     "success":  true
+                                 },
+                    "fraud_detection":  {
+                                            "fraud_analysis":  {
+                                                                   "confidence":  0.738,
+                                                                   "detailed_analysis":  {
+                                                                                             "experience_consistency":  {
+                                                                                                                            "confidence":  0.7,
+                                                                                                                            "red_flags":  [
+
+                                                                                                                                          ],
+                                                                                                                            "risk_contribution":  0.0
+                                                                                                                        },
+                                                                                             "skill_exaggeration":  {
+                                                                                                                        "confidence":  0.8,
+                                                                                                                        "red_flags":  [
+                                                                                                                                          "Langage potentiellement exagéré dans la description"
+                                                                                                                                      ],
+                                                                                                                        "risk_contribution":  0.3
+                                                                                                                    },
+                                                                                             "suspicious_patterns":  {
+                                                                                                                         "confidence":  0.75,
+                                                                                                                         "red_flags":  [
+
+                                                                                                                                       ],
+                                                                                                                         "risk_contribution":  0.0
+                                                                                                                     },
+                                                                                             "timeline_consistency":  {
+                                                                                                                          "confidence":  0.7,
+                                                                                                                          "red_flags":  [
+
+                                                                                                                                        ],
+                                                                                                                          "risk_contribution":  0.0
+                                                                                                                      }
+                                                                                         },
+                                                                   "recommendations":  [
+                                                                                           "🟢 Profil apparemment fiable - Procédure standard",
+                                                                                           "🚩 1 drapeaux rouges identifiés"
+                                                                                       ],
+                                                                   "red_flags":  [
+                                                                                     "Langage potentiellement exagéré dans la description"
+                                                                                 ],
+                                                                   "risk_level":  "VERY_LOW",
+                                                                   "risk_score":  0.06
+                                                               },
+                                            "metadata":  {
+                                                             "candidate_id":  1,
+                                                             "timestamp":  "2025-11-20T13:54:01.180402"
+                                                         },
+                                            "model_used":  "IA",
+                                            "success":  true,
+                                            "text_analysis":  {
+                                                                  "exaggeration":  {
+                                                                                       "exaggeration_level":  "high",
+                                                                                       "matches_found":  3,
+                                                                                       "score":  0.75,
+                                                                                       "total_indicators":  4
+                                                                                   },
+                                                                  "professionalism":  {
+                                                                                          "professional_indicators":  0,
+                                                                                          "professionalism_level":  "low",
+                                                                                          "score":  0.5,
+                                                                                          "unprofessional_indicators":  0
+                                                                                      },
+                                                                  "specificity":  {
+                                                                                      "high_specificity_matches":  0,
+                                                                                      "low_specificity_matches":  0,
+                                                                                      "score":  0.5,
+                                                                                      "specificity_level":  "medium"
+                                                                                  }
+                                                              }
+                                        },
+                    "skills_analysis":  {
+                                            "analysis_type":  "offre",
+                                            "metadata":  {
+                                                             "timestamp":  "2025-11-20T13:54:01.213850"
+                                                         },
+                                            "skills_analysis":  {
+                                                                    "analysis_confidence":  0.85,
+                                                                    "experience_level":  "not_specified",
+                                                                    "preferred_skills":  [
+                                                                                             "react",
+                                                                                             "docker",
+                                                                                             "mongodb",
+                                                                                             "aws",
+                                                                                             "node.js"
+                                                                                         ],
+                                                                    "required_skills":  [
+                                                                                            {
+                                                                                                "category":  "programming_languages",
+                                                                                                "confidence":  0.6,
+                                                                                                "skill":  "javascript"
+                                                                                            },
+                                                                                            {
+                                                                                                "category":  "frameworks",
+                                                                                                "confidence":  0.6,
+                                                                                                "skill":  "react"
+                                                                                            },
+                                                                                            {
+                                                                                                "category":  "frameworks",
+                                                                                                "confidence":  0.6,
+                                                                                                "skill":  "node.js"
+                                                                                            },
+                                                                                            {
+                                                                                                "category":  "databases",
+                                                                                                "confidence":  0.6,
+                                                                                                "skill":  "mongodb"
+                                                                                            },
+                                                                                            {
+                                                                                                "category":  "cloud_platforms",
+                                                                                                "confidence":  0.6,
+                                                                                                "skill":  "aws"
+                                                                                            },
+                                                                                            {
+                                                                                                "category":  "cloud_platforms",
+                                                                                                "confidence":  0.6,
+                                                                                                "skill":  "docker"
+                                                                                            }
+                                                                                        ],
+                                                                    "soft_skills_required":  [
+
+                                                                                             ],
+                                                                    "technologies_mentioned":  [
+
+                                                                                               ]
+                                                                },
+                                            "success":  true
+                                        }
+                }
+}

@@ -1,0 +1,692 @@
+2025-11-19 18:27:32,193 - root - INFO - D�marrage du service IA sur le port 5000
+2025-11-19 18:27:32,237 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.160:5000
+2025-11-19 18:27:32,237 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-19 18:27:32,238 - werkzeug - INFO -  * Restarting with stat
+2025-11-19 18:27:32,411 - root - INFO - D�marrage du service IA sur le port 5000
+2025-11-19 18:27:32,420 - werkzeug - WARNING -  * Debugger is active!
+2025-11-19 18:27:32,423 - werkzeug - INFO -  * Debugger PIN: 391-381-020
+2025-11-19 18:29:11,053 - werkzeug - INFO - 127.0.0.1 - - [19/Nov/2025 18:29:11] "GET /ai/health HTTP/1.1" 200 -
+2025-11-19 18:30:37,981 - root - ERROR - Erreur dans match-candidates: 400 Bad Request: Failed to decode JSON object: 'utf-8' codec can't decode byte 0xe9 in position 883: invalid continuation byte
+2025-11-19 18:30:37,981 - werkzeug - INFO - 127.0.0.1 - - [19/Nov/2025 18:30:37] "[35m[1mPOST /ai/match-candidates HTTP/1.1[0m" 500 -
+2025-11-19 18:31:37,951 - root - ERROR - Erreur dans match-candidates: 400 Bad Request: Failed to decode JSON object: 'utf-8' codec can't decode byte 0xe9 in position 883: invalid continuation byte
+2025-11-19 18:31:37,951 - werkzeug - INFO - 127.0.0.1 - - [19/Nov/2025 18:31:37] "[35m[1mPOST /ai/match-candidates HTTP/1.1[0m" 500 -
+2025-11-19 18:35:43,724 - werkzeug - INFO -  * Detected change in 'C:\\Users\\arbih\\OneDrive\\Bureau\\smart_career_hub_ai\\models\\candidature_matcher.py', reloading
+2025-11-19 18:35:43,758 - werkzeug - INFO -  * Restarting with stat
+2025-11-19 18:35:43,916 - root - INFO - D�marrage du service IA sur le port 5000
+2025-11-19 18:35:43,932 - werkzeug - WARNING -  * Debugger is active!
+2025-11-19 18:35:43,932 - werkzeug - INFO -  * Debugger PIN: 391-381-020
+2025-11-19 18:37:04,504 - werkzeug - INFO -  * Detected change in 'C:\\Users\\arbih\\OneDrive\\Bureau\\smart_career_hub_ai\\models\\profile_analyzer.py', reloading
+2025-11-19 18:37:04,534 - werkzeug - INFO -  * Restarting with stat
+2025-11-19 18:37:04,745 - root - INFO - D�marrage du service IA sur le port 5000
+2025-11-19 18:37:04,754 - werkzeug - WARNING -  * Debugger is active!
+2025-11-19 18:37:04,757 - werkzeug - INFO -  * Debugger PIN: 391-381-020
+2025-11-19 18:37:49,035 - werkzeug - INFO -  * Detected change in 'C:\\Users\\arbih\\OneDrive\\Bureau\\smart_career_hub_ai\\app.py', reloading
+2025-11-19 18:37:49,064 - werkzeug - INFO -  * Restarting with stat
+2025-11-19 18:37:50,038 - root - INFO - D�marrage du service IA sur le port 5000
+2025-11-19 18:37:50,038 - werkzeug - WARNING -  * Debugger is active!
+2025-11-19 18:37:50,049 - werkzeug - INFO -  * Debugger PIN: 391-381-020
+2025-11-19 18:38:32,002 - root - INFO - D�marrage du service IA sur le port 5000
+2025-11-19 18:38:32,025 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.160:5000
+2025-11-19 18:38:32,025 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-19 18:38:32,025 - werkzeug - INFO -  * Restarting with stat
+2025-11-19 18:38:32,839 - root - INFO - D�marrage du service IA sur le port 5000
+2025-11-19 18:38:32,839 - werkzeug - WARNING -  * Debugger is active!
+2025-11-19 18:38:32,850 - werkzeug - INFO -  * Debugger PIN: 391-381-020
+2025-11-19 18:39:18,091 - root - ERROR - Erreur dans match-candidates: 400 Bad Request: Failed to decode JSON object: 'utf-8' codec can't decode byte 0xe9 in position 922: invalid continuation byte
+2025-11-19 18:39:18,091 - werkzeug - INFO - 127.0.0.1 - - [19/Nov/2025 18:39:18] "[35m[1mPOST /ai/match-candidates HTTP/1.1[0m" 500 -
+2025-11-19 18:39:28,945 - werkzeug - INFO - 127.0.0.1 - - [19/Nov/2025 18:39:28] "[31m[1mGET /ai/match-candidates HTTP/1.1[0m" 405 -
+2025-11-19 18:39:29,014 - werkzeug - INFO - 127.0.0.1 - - [19/Nov/2025 18:39:29] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-19 18:39:47,037 - werkzeug - INFO - 127.0.0.1 - - [19/Nov/2025 18:39:47] "[31m[1mGET /ai/match-candidates HTTP/1.1[0m" 405 -
+2025-11-19 18:42:42,607 - root - INFO - Requ�te re�ue pour matching: 3 candidats
+2025-11-19 18:42:42,607 - werkzeug - INFO - 127.0.0.1 - - [19/Nov/2025 18:42:42] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-11-19 18:45:01,268 - root - INFO - Requ�te re�ue pour matching: 3 candidats
+2025-11-19 18:45:01,268 - werkzeug - INFO - 127.0.0.1 - - [19/Nov/2025 18:45:01] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-11-19 18:45:38,523 - werkzeug - INFO - 127.0.0.1 - - [19/Nov/2025 18:45:38] "GET /ai/health HTTP/1.1" 200 -
+2025-11-19 18:46:15,163 - werkzeug - INFO - 127.0.0.1 - - [19/Nov/2025 18:46:15] "POST /ai/analyze-profile HTTP/1.1" 200 -
+2025-11-19 18:46:44,285 - werkzeug - INFO - 127.0.0.1 - - [19/Nov/2025 18:46:44] "[31m[1mGET /ai/analyze-profile HTTP/1.1[0m" 405 -
+2025-11-19 19:17:36,037 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-11-19 19:17:36,037 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-11-19 19:17:36,037 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-11-19 19:17:36,065 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.160:5000
+2025-11-19 19:17:36,066 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-19 19:17:36,067 - werkzeug - INFO -  * Restarting with stat
+2025-11-19 19:17:36,888 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-11-19 19:17:36,888 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-11-19 19:17:36,888 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-11-19 19:17:36,897 - werkzeug - WARNING -  * Debugger is active!
+2025-11-19 19:17:36,897 - werkzeug - INFO -  * Debugger PIN: 391-381-020
+2025-11-19 19:18:35,482 - werkzeug - INFO - 127.0.0.1 - - [19/Nov/2025 19:18:35] "GET /ai/health HTTP/1.1" 200 -
+2025-11-19 19:18:36,367 - werkzeug - INFO - 127.0.0.1 - - [19/Nov/2025 19:18:36] "GET /ai/health HTTP/1.1" 200 -
+2025-11-19 19:19:22,591 - root - INFO - 📥 Requête matching: 3 candidats pour offre 'Développeur Senior Java Spring Boot'
+2025-11-19 19:19:22,591 - root - INFO - ✅ Matching IA terminé: 3 résultats générés
+2025-11-19 19:19:22,599 - werkzeug - INFO - 127.0.0.1 - - [19/Nov/2025 19:19:22] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-11-20 13:14:27,357 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-11-20 13:14:27,358 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-11-20 13:14:27,360 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-11-20 13:14:27,387 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.10.226.77:5000
+2025-11-20 13:14:27,389 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-20 13:14:27,391 - werkzeug - INFO -  * Restarting with stat
+2025-11-20 13:14:29,669 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-11-20 13:14:29,678 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-11-20 13:14:29,678 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-11-20 13:14:29,694 - werkzeug - WARNING -  * Debugger is active!
+2025-11-20 13:14:29,704 - werkzeug - INFO -  * Debugger PIN: 391-381-020
+2025-11-20 13:15:35,605 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:15:35] "GET /ai/health HTTP/1.1" 200 -
+2025-11-20 13:16:20,284 - root - INFO - 📥 Requête matching: 3 candidats pour offre 'Développeur Senior Java Spring Boot'
+2025-11-20 13:16:20,284 - root - INFO - ✅ Matching IA terminé: 3 résultats générés
+2025-11-20 13:16:20,297 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:16:20] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-11-20 13:18:19,723 - root - INFO - 📥 Analyse profil: candidat 1
+2025-11-20 13:18:19,723 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:18:19] "[31m[1mPOST /ai/analyze-profile HTTP/1.1[0m" 400 -
+2025-11-20 13:20:55,530 - root - INFO - 📥 Analyse profil: candidat 1
+2025-11-20 13:20:55,530 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:20:55] "[31m[1mPOST /ai/analyze-profile HTTP/1.1[0m" 400 -
+2025-11-20 13:21:43,255 - root - INFO - 📥 Analyse profil: candidat 1
+2025-11-20 13:21:43,255 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:21:43] "POST /ai/analyze-profile HTTP/1.1" 200 -
+2025-11-20 13:24:16,505 - root - ERROR - ❌ Erreur dans detect-fraud: 400 Bad Request: Failed to decode JSON object: Expecting value: line 1 column 1 (char 0)
+2025-11-20 13:24:16,521 - root - ERROR - Traceback (most recent call last):
+  File "C:\Users\arbih\OneDrive\Bureau\smart_career_hub_ai\.venv\Lib\site-packages\werkzeug\wrappers\request.py", line 611, in get_json
+    rv = self.json_module.loads(data)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\arbih\OneDrive\Bureau\smart_career_hub_ai\.venv\Lib\site-packages\flask\json\provider.py", line 188, in loads
+    return json.loads(s, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\arbih\AppData\Local\Programs\Python\Python312\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\arbih\AppData\Local\Programs\Python\Python312\Lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\arbih\AppData\Local\Programs\Python\Python312\Lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\arbih\OneDrive\Bureau\smart_career_hub_ai\app.py", line 244, in detect_fraud
+    validation_result = data_validator.validate_ai_request(request.json, 'detect-fraud')
+                                                           ^^^^^^^^^^^^
+  File "C:\Users\arbih\OneDrive\Bureau\smart_career_hub_ai\.venv\Lib\site-packages\werkzeug\wrappers\request.py", line 560, in json
+    return self.get_json()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\arbih\OneDrive\Bureau\smart_career_hub_ai\.venv\Lib\site-packages\werkzeug\wrappers\request.py", line 620, in get_json
+    rv = self.on_json_loading_failed(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\arbih\OneDrive\Bureau\smart_career_hub_ai\.venv\Lib\site-packages\flask\wrappers.py", line 130, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\arbih\OneDrive\Bureau\smart_career_hub_ai\.venv\Lib\site-packages\werkzeug\wrappers\request.py", line 645, in on_json_loading_failed
+    raise BadRequest(f"Failed to decode JSON object: {e}")
+werkzeug.exceptions.BadRequest: 400 Bad Request: Failed to decode JSON object: Expecting value: line 1 column 1 (char 0)
+
+2025-11-20 13:24:16,524 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:24:16] "[35m[1mPOST /ai/detect-fraud HTTP/1.1[0m" 500 -
+2025-11-20 13:26:14,255 - root - INFO - 📥 Détection fraude: candidat 1
+2025-11-20 13:26:14,255 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:26:14] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-11-20 13:27:37,249 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-11-20 13:27:37,249 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:27:37] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-11-20 13:28:21,568 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:28:21] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-11-20 13:29:22,050 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:29:22] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-11-20 13:40:51,344 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:40:51] "GET /ai/health HTTP/1.1" 200 -
+2025-11-20 13:40:51,464 - root - INFO - 📥 Requête matching: 3 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-11-20 13:40:51,464 - root - INFO - ✅ Matching IA terminé: 3 résultats générés
+2025-11-20 13:40:51,472 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:40:51] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-11-20 13:40:51,519 - root - INFO - 📥 Analyse profil: candidat 1
+2025-11-20 13:40:51,519 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:40:51] "[31m[1mPOST /ai/analyze-profile HTTP/1.1[0m" 400 -
+2025-11-20 13:40:51,586 - root - INFO - 📥 Détection fraude: candidat 1
+2025-11-20 13:40:51,586 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:40:51] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-11-20 13:40:51,610 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-11-20 13:40:51,610 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:40:51] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-11-20 13:40:51,629 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:40:51] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-11-20 13:40:51,634 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:40:51] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-11-20 13:40:51,651 - root - INFO - 📥 Analyse par lot: 2 candidatures
+2025-11-20 13:40:51,651 - models.profile_analyzer - ERROR - Erreur dans l'analyse de profil: 'str' object has no attribute 'get'
+2025-11-20 13:40:51,651 - models.fraud_detector - ERROR - Erreur dans l'analyse de fraude: 'str' object has no attribute 'get'
+2025-11-20 13:40:51,651 - root - ERROR - ❌ Erreur dans l'analyse de la candidature 1: 'str' object has no attribute 'get'
+2025-11-20 13:40:51,651 - models.profile_analyzer - ERROR - Erreur dans l'analyse de profil: 'str' object has no attribute 'get'
+2025-11-20 13:40:51,651 - models.fraud_detector - ERROR - Erreur dans l'analyse de fraude: 'str' object has no attribute 'get'
+2025-11-20 13:40:51,651 - root - ERROR - ❌ Erreur dans l'analyse de la candidature 2: 'str' object has no attribute 'get'
+2025-11-20 13:40:51,651 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:40:51] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-11-20 13:54:01,085 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:54:01] "GET /ai/health HTTP/1.1" 200 -
+2025-11-20 13:54:01,116 - root - INFO - 📥 Requête matching: 3 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-11-20 13:54:01,116 - root - INFO - ✅ Matching IA terminé: 3 résultats générés
+2025-11-20 13:54:01,123 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:54:01] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-11-20 13:54:01,159 - root - INFO - 📥 Analyse profil: candidat 1
+2025-11-20 13:54:01,159 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:54:01] "[31m[1mPOST /ai/analyze-profile HTTP/1.1[0m" 400 -
+2025-11-20 13:54:01,180 - root - INFO - 📥 Détection fraude: candidat 1
+2025-11-20 13:54:01,180 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:54:01] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-11-20 13:54:01,197 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-11-20 13:54:01,197 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:54:01] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-11-20 13:54:01,213 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:54:01] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-11-20 13:54:01,230 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:54:01] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-11-20 13:54:01,246 - root - INFO - 📥 Analyse par lot: 2 candidatures
+2025-11-20 13:54:01,246 - models.profile_analyzer - ERROR - Erreur dans l'analyse de profil: 'str' object has no attribute 'get'
+2025-11-20 13:54:01,246 - models.fraud_detector - ERROR - Erreur dans l'analyse de fraude: 'str' object has no attribute 'get'
+2025-11-20 13:54:01,246 - root - ERROR - ❌ Erreur dans l'analyse de la candidature 1: 'str' object has no attribute 'get'
+2025-11-20 13:54:01,246 - models.profile_analyzer - ERROR - Erreur dans l'analyse de profil: 'str' object has no attribute 'get'
+2025-11-20 13:54:01,246 - models.fraud_detector - ERROR - Erreur dans l'analyse de fraude: 'str' object has no attribute 'get'
+2025-11-20 13:54:01,255 - root - ERROR - ❌ Erreur dans l'analyse de la candidature 2: 'str' object has no attribute 'get'
+2025-11-20 13:54:01,255 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:54:01] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-11-20 13:58:09,037 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:58:09] "GET /ai/health HTTP/1.1" 200 -
+2025-11-20 13:58:09,100 - root - INFO - 📥 Requête matching: 3 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-11-20 13:58:09,100 - root - INFO - ✅ Matching IA terminé: 3 résultats générés
+2025-11-20 13:58:09,100 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:58:09] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-11-20 13:58:24,043 - root - INFO - 📥 Analyse profil: candidat 1
+2025-11-20 13:58:24,043 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:58:24] "[31m[1mPOST /ai/analyze-profile HTTP/1.1[0m" 400 -
+2025-11-20 13:58:24,097 - root - INFO - 📥 Détection fraude: candidat 1
+2025-11-20 13:58:24,097 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:58:24] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-11-20 13:58:24,118 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-11-20 13:58:24,118 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:58:24] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-11-20 13:58:24,144 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:58:24] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-11-20 13:58:24,160 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:58:24] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-11-20 13:58:24,165 - root - INFO - 📥 Analyse par lot: 2 candidatures
+2025-11-20 13:58:24,165 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 13:58:24] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-11-20 14:00:23,648 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:00:23] "GET /ai/health HTTP/1.1" 200 -
+2025-11-20 14:00:23,667 - root - INFO - 📥 Requête matching: 3 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-11-20 14:00:23,667 - root - INFO - ✅ Matching IA terminé: 3 résultats générés
+2025-11-20 14:00:23,667 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:00:23] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-11-20 14:00:23,710 - root - INFO - 📥 Analyse profil: candidat 1
+2025-11-20 14:00:23,710 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:00:23] "[31m[1mPOST /ai/analyze-profile HTTP/1.1[0m" 400 -
+2025-11-20 14:00:23,737 - root - INFO - 📥 Détection fraude: candidat 1
+2025-11-20 14:00:23,758 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:00:23] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-11-20 14:00:23,777 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-11-20 14:00:23,777 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:00:23] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-11-20 14:00:23,797 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:00:23] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-11-20 14:00:23,797 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:00:23] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-11-20 14:00:23,809 - root - INFO - 📥 Analyse par lot: 2 candidatures
+2025-11-20 14:00:23,809 - models.profile_analyzer - ERROR - Erreur dans l'analyse de profil: 'str' object has no attribute 'get'
+2025-11-20 14:00:23,819 - models.fraud_detector - ERROR - Erreur dans l'analyse de fraude: 'str' object has no attribute 'get'
+2025-11-20 14:00:23,819 - root - ERROR - ❌ Erreur dans l'analyse de la candidature 1: 'str' object has no attribute 'get'
+2025-11-20 14:00:23,819 - models.profile_analyzer - ERROR - Erreur dans l'analyse de profil: 'str' object has no attribute 'get'
+2025-11-20 14:00:23,819 - models.fraud_detector - ERROR - Erreur dans l'analyse de fraude: 'str' object has no attribute 'get'
+2025-11-20 14:00:23,819 - root - ERROR - ❌ Erreur dans l'analyse de la candidature 2: 'str' object has no attribute 'get'
+2025-11-20 14:00:23,819 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:00:23] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-11-20 14:02:59,805 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:02:59] "GET /ai/health HTTP/1.1" 200 -
+2025-11-20 14:02:59,837 - root - INFO - 📥 Requête matching: 3 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-11-20 14:02:59,837 - root - INFO - ✅ Matching IA terminé: 3 résultats générés
+2025-11-20 14:02:59,841 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:02:59] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-11-20 14:02:59,862 - root - INFO - 📥 Analyse profil: candidat N/A
+2025-11-20 14:02:59,862 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:02:59] "[31m[1mPOST /ai/analyze-profile HTTP/1.1[0m" 400 -
+2025-11-20 14:02:59,869 - root - INFO - 📥 Détection fraude: candidat N/A
+2025-11-20 14:02:59,869 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:02:59] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-11-20 14:02:59,885 - root - INFO - 📥 Génération rapport: candidat N/A pour offre N/A
+2025-11-20 14:02:59,885 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:02:59] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-11-20 14:02:59,901 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:02:59] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-11-20 14:02:59,901 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:02:59] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-11-20 14:02:59,919 - root - INFO - 📥 Analyse par lot: 1 candidatures
+2025-11-20 14:02:59,919 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:02:59] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-11-20 14:10:14,404 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:10:14] "GET /ai/health HTTP/1.1" 200 -
+2025-11-20 14:10:14,404 - root - INFO - 📥 Requête matching: 2 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-11-20 14:10:14,404 - root - INFO - ✅ Matching IA terminé: 2 résultats générés
+2025-11-20 14:10:14,404 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:10:14] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-11-20 14:10:14,423 - root - INFO - 📥 Analyse profil: candidat N/A
+2025-11-20 14:10:14,423 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:10:14] "[31m[1mPOST /ai/analyze-profile HTTP/1.1[0m" 400 -
+2025-11-20 14:10:14,423 - root - INFO - 📥 Détection fraude: candidat N/A
+2025-11-20 14:10:14,423 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:10:14] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-11-20 14:10:14,423 - root - INFO - 📥 Génération rapport: candidat N/A pour offre N/A
+2025-11-20 14:10:14,423 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:10:14] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-11-20 14:10:14,436 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:10:14] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-11-20 14:10:14,444 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:10:14] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-11-20 14:10:14,444 - root - INFO - 📥 Analyse par lot: 1 candidatures
+2025-11-20 14:10:14,444 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:10:14] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-11-20 14:29:03,382 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:29:03] "GET /ai/health HTTP/1.1" 200 -
+2025-11-20 14:29:03,382 - root - INFO - 📥 Requête matching: 3 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-11-20 14:29:03,382 - root - INFO - ✅ Matching IA terminé: 3 résultats générés
+2025-11-20 14:29:03,382 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:29:03] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-11-20 14:29:03,398 - root - INFO - 📥 Analyse profil: candidat 1
+2025-11-20 14:29:03,398 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:29:03] "[31m[1mPOST /ai/analyze-profile HTTP/1.1[0m" 400 -
+2025-11-20 14:29:03,398 - root - INFO - 📥 Détection fraude: candidat 1
+2025-11-20 14:29:03,398 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:29:03] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-11-20 14:29:03,398 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-11-20 14:29:03,398 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:29:03] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-11-20 14:29:03,419 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:29:03] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-11-20 14:29:03,419 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:29:03] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-11-20 14:29:03,419 - root - INFO - 📥 Analyse par lot: 2 candidatures
+2025-11-20 14:29:03,419 - models.profile_analyzer - ERROR - Erreur dans l'analyse de profil: 'str' object has no attribute 'get'
+2025-11-20 14:29:03,419 - models.fraud_detector - ERROR - Erreur dans l'analyse de fraude: 'str' object has no attribute 'get'
+2025-11-20 14:29:03,419 - root - ERROR - ❌ Erreur dans l'analyse de la candidature 1: 'str' object has no attribute 'get'
+2025-11-20 14:29:03,419 - models.profile_analyzer - ERROR - Erreur dans l'analyse de profil: 'str' object has no attribute 'get'
+2025-11-20 14:29:03,419 - models.fraud_detector - ERROR - Erreur dans l'analyse de fraude: 'str' object has no attribute 'get'
+2025-11-20 14:29:03,419 - root - ERROR - ❌ Erreur dans l'analyse de la candidature 2: 'str' object has no attribute 'get'
+2025-11-20 14:29:03,419 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:29:03] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-11-20 14:32:35,649 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:32:35] "GET /ai/health HTTP/1.1" 200 -
+2025-11-20 14:32:35,653 - root - INFO - 📥 Requête matching: 1 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-11-20 14:32:35,653 - root - INFO - ✅ Matching IA terminé: 1 résultats générés
+2025-11-20 14:32:35,654 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:32:35] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-11-20 14:32:35,658 - root - INFO - 📥 Analyse profil: candidat 1
+2025-11-20 14:32:35,658 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:32:35] "[31m[1mPOST /ai/analyze-profile HTTP/1.1[0m" 400 -
+2025-11-20 14:32:35,662 - root - INFO - 📥 Détection fraude: candidat 1
+2025-11-20 14:32:35,662 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:32:35] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-11-20 14:32:35,666 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-11-20 14:32:35,667 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:32:35] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-11-20 14:32:35,673 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:32:35] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-11-20 14:32:35,676 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:32:35] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-11-20 14:32:35,680 - root - INFO - 📥 Analyse par lot: 1 candidatures
+2025-11-20 14:32:35,680 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:32:35] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-11-20 14:34:58,928 - werkzeug - INFO -  * Detected change in 'C:\\Users\\arbih\\OneDrive\\Bureau\\smart_career_hub_ai\\models\\profile_analyzer.py', reloading
+2025-11-20 14:34:59,397 - werkzeug - INFO -  * Restarting with stat
+2025-11-20 14:35:00,956 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-11-20 14:35:00,957 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-11-20 14:35:00,958 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-11-20 14:35:00,970 - werkzeug - WARNING -  * Debugger is active!
+2025-11-20 14:35:00,972 - werkzeug - INFO -  * Debugger PIN: 391-381-020
+2025-11-20 14:35:15,865 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:35:15] "GET /ai/health HTTP/1.1" 200 -
+2025-11-20 14:35:15,865 - root - INFO - 📥 Requête matching: 1 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-11-20 14:35:15,865 - root - INFO - ✅ Matching IA terminé: 1 résultats générés
+2025-11-20 14:35:15,865 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:35:15] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-11-20 14:35:15,881 - root - INFO - 📥 Analyse profil: candidat 1
+2025-11-20 14:35:15,881 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:35:15] "[31m[1mPOST /ai/analyze-profile HTTP/1.1[0m" 400 -
+2025-11-20 14:35:15,881 - root - INFO - 📥 Détection fraude: candidat 1
+2025-11-20 14:35:15,881 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:35:15] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-11-20 14:35:15,898 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-11-20 14:35:15,898 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:35:15] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-11-20 14:35:15,901 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:35:15] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-11-20 14:35:15,901 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:35:15] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-11-20 14:35:15,901 - root - INFO - 📥 Analyse par lot: 1 candidatures
+2025-11-20 14:35:15,901 - models.profile_analyzer - INFO - Début de l'analyse du profil...
+2025-11-20 14:35:15,901 - models.profile_analyzer - INFO - Analyse terminée avec succès.
+2025-11-20 14:35:15,901 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:35:15] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-11-20 14:43:43,647 - werkzeug - INFO -  * Detected change in 'C:\\Users\\arbih\\OneDrive\\Bureau\\smart_career_hub_ai\\app.py', reloading
+2025-11-20 14:43:43,780 - werkzeug - INFO -  * Restarting with stat
+2025-11-20 14:43:44,881 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-11-20 14:43:44,885 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-11-20 14:43:44,885 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-11-20 14:43:44,885 - werkzeug - WARNING -  * Debugger is active!
+2025-11-20 14:43:44,885 - werkzeug - INFO -  * Debugger PIN: 391-381-020
+2025-11-20 14:43:59,773 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:43:59] "GET /ai/health HTTP/1.1" 200 -
+2025-11-20 14:43:59,789 - root - INFO - 📥 Requête matching: 1 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-11-20 14:43:59,789 - root - INFO - ✅ Matching IA terminé: 1 résultats générés
+2025-11-20 14:43:59,798 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:43:59] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-11-20 14:43:59,805 - root - INFO - 📥 Analyse profil: candidat 1
+2025-11-20 14:43:59,807 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:43:59] "[31m[1mPOST /ai/analyze-profile HTTP/1.1[0m" 400 -
+2025-11-20 14:43:59,811 - root - INFO - 📥 Détection fraude: candidat 1
+2025-11-20 14:43:59,813 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:43:59] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-11-20 14:43:59,817 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-11-20 14:43:59,817 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:43:59] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-11-20 14:43:59,818 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:43:59] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-11-20 14:43:59,824 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:43:59] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-11-20 14:43:59,824 - root - INFO - 📥 Analyse par lot: 1 candidatures
+2025-11-20 14:43:59,824 - models.profile_analyzer - INFO - Début de l'analyse du profil...
+2025-11-20 14:43:59,824 - models.profile_analyzer - INFO - Analyse terminée avec succès.
+2025-11-20 14:43:59,824 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:43:59] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-11-20 14:44:56,851 - werkzeug - INFO -  * Detected change in 'C:\\Users\\arbih\\OneDrive\\Bureau\\smart_career_hub_ai\\app.py', reloading
+2025-11-20 14:44:56,968 - werkzeug - INFO -  * Restarting with stat
+2025-11-20 14:44:57,889 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-11-20 14:44:57,889 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-11-20 14:44:57,889 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-11-20 14:44:57,897 - werkzeug - WARNING -  * Debugger is active!
+2025-11-20 14:44:57,899 - werkzeug - INFO -  * Debugger PIN: 391-381-020
+2025-11-20 14:45:02,033 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:45:02] "GET /ai/health HTTP/1.1" 200 -
+2025-11-20 14:45:02,038 - root - INFO - 📥 Requête matching: 1 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-11-20 14:45:02,038 - root - INFO - ✅ Matching IA terminé: 1 résultats générés
+2025-11-20 14:45:02,041 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:45:02] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-11-20 14:45:02,045 - root - INFO - 📥 Analyse profil: candidat 1
+2025-11-20 14:45:02,045 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:45:02] "[31m[1mPOST /ai/analyze-profile HTTP/1.1[0m" 400 -
+2025-11-20 14:45:02,050 - root - INFO - 📥 Détection fraude: candidat 1
+2025-11-20 14:45:02,054 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:45:02] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-11-20 14:45:02,057 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-11-20 14:45:02,057 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:45:02] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-11-20 14:45:02,062 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:45:02] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-11-20 14:45:02,062 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:45:02] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-11-20 14:45:02,069 - root - INFO - 📥 Analyse par lot: 1 candidatures
+2025-11-20 14:45:02,069 - models.profile_analyzer - INFO - Début de l'analyse du profil...
+2025-11-20 14:45:02,069 - models.profile_analyzer - INFO - Analyse terminée avec succès.
+2025-11-20 14:45:02,069 - werkzeug - INFO - 127.0.0.1 - - [20/Nov/2025 14:45:02] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-11-20 14:48:38,720 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-11-20 14:48:38,725 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-11-20 14:48:38,725 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-11-20 14:48:38,742 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.10.226.77:5000
+2025-11-20 14:48:38,742 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-20 14:48:38,742 - werkzeug - INFO -  * Restarting with stat
+2025-11-20 14:48:39,574 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-11-20 14:48:39,575 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-11-20 14:48:39,576 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-11-20 14:48:39,579 - werkzeug - WARNING -  * Debugger is active!
+2025-11-20 14:48:39,581 - werkzeug - INFO -  * Debugger PIN: 391-381-020
+2025-12-03 09:49:45,068 - root - ERROR - ❌ Erreur lors de l'initialisation des modèles IA: No module named 'sklearn'
+2025-12-03 09:49:45,084 - root - ERROR - Traceback (most recent call last):
+  File "C:\Users\arbih\OneDrive\Bureau\smart_career_hub_ai\app.py", line 32, in <module>
+    from models.candidature_matcher import CandidateMatcher
+  File "C:\Users\arbih\OneDrive\Bureau\smart_career_hub_ai\models\candidature_matcher.py", line 1, in <module>
+    from sklearn.feature_extraction.text import TfidfVectorizer
+ModuleNotFoundError: No module named 'sklearn'
+
+2025-12-03 09:53:58,976 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-12-03 09:53:58,976 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-12-03 09:53:58,976 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-12-03 09:53:59,043 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.80:5000
+2025-12-03 09:53:59,043 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-03 09:53:59,051 - werkzeug - INFO -  * Restarting with stat
+2025-12-03 09:54:00,103 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-12-03 09:54:00,119 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-12-03 09:54:00,119 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-12-03 09:54:00,119 - werkzeug - WARNING -  * Debugger is active!
+2025-12-03 09:54:00,131 - werkzeug - INFO -  * Debugger PIN: 958-108-213
+2025-12-03 09:54:31,240 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 09:54:31] "[33mGET / HTTP/1.1[0m" 404 -
+2025-12-03 09:54:31,332 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 09:54:31] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-03 09:54:37,815 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 09:54:37] "[33mGET /ai HTTP/1.1[0m" 404 -
+2025-12-03 09:54:40,239 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 09:54:40] "[33mGET /ai HTTP/1.1[0m" 404 -
+2025-12-03 09:54:56,818 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 09:54:56] "GET /ai/health HTTP/1.1" 200 -
+2025-12-03 09:54:56,896 - root - INFO - 📥 Requête matching: 1 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-12-03 09:54:56,896 - root - INFO - ✅ Matching IA terminé: 1 résultats générés
+2025-12-03 09:54:56,912 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 09:54:56] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-12-03 09:54:56,948 - root - INFO - 📥 Analyse profil: candidat 1
+2025-12-03 09:54:56,948 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 09:54:56] "[31m[1mPOST /ai/analyze-profile HTTP/1.1[0m" 400 -
+2025-12-03 09:54:56,980 - root - INFO - 📥 Détection fraude: candidat 1
+2025-12-03 09:54:56,980 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 09:54:56] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-12-03 09:54:56,994 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-12-03 09:54:56,994 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 09:54:56] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-12-03 09:54:57,006 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 09:54:57] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-12-03 09:54:57,025 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 09:54:57] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-12-03 09:54:57,038 - root - INFO - 📥 Analyse par lot: 1 candidatures
+2025-12-03 09:54:57,038 - models.profile_analyzer - INFO - Début de l'analyse du profil...
+2025-12-03 09:54:57,038 - models.profile_analyzer - INFO - Analyse terminée avec succès.
+2025-12-03 09:54:57,038 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 09:54:57] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-12-03 09:57:54,754 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 09:57:54] "GET /ai/health HTTP/1.1" 200 -
+2025-12-03 09:57:54,770 - root - INFO - 📥 Requête matching: 1 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-12-03 09:57:54,770 - root - INFO - ✅ Matching IA terminé: 1 résultats générés
+2025-12-03 09:57:54,779 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 09:57:54] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-12-03 09:57:54,797 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 09:57:54] "[33mPOST /ai/profile_analyzer HTTP/1.1[0m" 404 -
+2025-12-03 09:57:54,821 - root - INFO - 📥 Détection fraude: candidat 1
+2025-12-03 09:57:54,826 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 09:57:54] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-12-03 09:57:54,846 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-12-03 09:57:54,850 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 09:57:54] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-12-03 09:57:54,867 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 09:57:54] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-12-03 09:57:54,883 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 09:57:54] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-12-03 09:57:54,900 - root - INFO - 📥 Analyse par lot: 1 candidatures
+2025-12-03 09:57:54,900 - models.profile_analyzer - INFO - Début de l'analyse du profil...
+2025-12-03 09:57:54,900 - models.profile_analyzer - INFO - Analyse terminée avec succès.
+2025-12-03 09:57:54,903 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 09:57:54] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-12-03 10:03:10,088 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:03:10] "GET /ai/health HTTP/1.1" 200 -
+2025-12-03 10:03:10,110 - root - INFO - 📥 Requête matching: 1 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-12-03 10:03:10,115 - root - INFO - ✅ Matching IA terminé: 1 résultats générés
+2025-12-03 10:03:10,120 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:03:10] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-12-03 10:03:10,143 - root - INFO - 📥 Analyse profil: candidat 1
+2025-12-03 10:03:10,143 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:03:10] "[31m[1mPOST /ai/analyze-profile HTTP/1.1[0m" 400 -
+2025-12-03 10:03:10,167 - root - INFO - 📥 Détection fraude: candidat 1
+2025-12-03 10:03:10,172 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:03:10] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-12-03 10:03:10,184 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-12-03 10:03:10,187 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:03:10] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-12-03 10:03:10,202 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:03:10] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-12-03 10:03:10,218 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:03:10] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-12-03 10:03:10,234 - root - INFO - 📥 Analyse par lot: 1 candidatures
+2025-12-03 10:03:10,237 - models.profile_analyzer - INFO - Début de l'analyse du profil...
+2025-12-03 10:03:10,237 - models.profile_analyzer - INFO - Analyse terminée avec succès.
+2025-12-03 10:03:10,239 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:03:10] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-12-03 10:08:51,547 - werkzeug - INFO -  * Detected change in 'C:\\Users\\arbih\\OneDrive\\Bureau\\smart_career_hub_ai\\models\\profile_analyzer.py', reloading
+2025-12-03 10:08:51,690 - werkzeug - INFO -  * Restarting with stat
+2025-12-03 10:08:53,265 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-12-03 10:08:53,265 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-12-03 10:08:53,265 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-12-03 10:08:53,330 - werkzeug - WARNING -  * Debugger is active!
+2025-12-03 10:08:53,337 - werkzeug - INFO -  * Debugger PIN: 958-108-213
+2025-12-03 10:08:57,391 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:08:57] "GET /ai/health HTTP/1.1" 200 -
+2025-12-03 10:08:57,420 - root - INFO - 📥 Requête matching: 1 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-12-03 10:08:57,420 - root - INFO - ✅ Matching IA terminé: 1 résultats générés
+2025-12-03 10:08:57,431 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:08:57] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-12-03 10:08:57,468 - root - INFO - 📥 Analyse profil: candidat 1
+2025-12-03 10:08:57,483 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:08:57] "[31m[1mPOST /ai/analyze-profile HTTP/1.1[0m" 400 -
+2025-12-03 10:08:57,543 - root - INFO - 📥 Détection fraude: candidat 1
+2025-12-03 10:08:57,558 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:08:57] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-12-03 10:08:57,622 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-12-03 10:08:57,637 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:08:57] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-12-03 10:08:57,653 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:08:57] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-12-03 10:08:57,691 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:08:57] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-12-03 10:08:57,733 - root - INFO - 📥 Analyse par lot: 1 candidatures
+2025-12-03 10:08:57,749 - models.profile_analyzer - INFO - Début de l'analyse du profil...
+2025-12-03 10:08:57,749 - models.profile_analyzer - INFO - Analyse terminée avec succès.
+2025-12-03 10:08:57,765 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:08:57] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-12-03 10:10:16,814 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:10:16] "GET /ai/health HTTP/1.1" 200 -
+2025-12-03 10:10:16,832 - root - INFO - 📥 Requête matching: 1 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-12-03 10:10:16,837 - root - INFO - ✅ Matching IA terminé: 1 résultats générés
+2025-12-03 10:10:16,843 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:10:16] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-12-03 10:10:16,859 - root - INFO - 📥 Analyse profil: candidat 1
+2025-12-03 10:10:16,859 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:10:16] "[31m[1mPOST /ai/analyze-profile HTTP/1.1[0m" 400 -
+2025-12-03 10:10:16,880 - root - INFO - 📥 Détection fraude: candidat 1
+2025-12-03 10:10:16,891 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:10:16] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-12-03 10:10:16,911 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-12-03 10:10:16,911 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:10:16] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-12-03 10:10:16,938 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:10:16] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-12-03 10:10:16,954 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:10:16] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-12-03 10:10:16,978 - root - INFO - 📥 Analyse par lot: 1 candidatures
+2025-12-03 10:10:16,978 - models.profile_analyzer - INFO - Début de l'analyse du profil...
+2025-12-03 10:10:16,978 - models.profile_analyzer - INFO - Analyse terminée avec succès.
+2025-12-03 10:10:16,978 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:10:16] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-12-03 10:10:35,533 - werkzeug - INFO -  * Detected change in 'C:\\Users\\arbih\\OneDrive\\Bureau\\smart_career_hub_ai\\models\\profile_analyzer.py', reloading
+2025-12-03 10:10:35,699 - werkzeug - INFO -  * Restarting with stat
+2025-12-03 10:10:36,829 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-12-03 10:10:36,829 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-12-03 10:10:36,829 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-12-03 10:10:36,845 - werkzeug - WARNING -  * Debugger is active!
+2025-12-03 10:10:36,845 - werkzeug - INFO -  * Debugger PIN: 958-108-213
+2025-12-03 10:14:01,121 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-12-03 10:14:01,121 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-12-03 10:14:01,121 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-12-03 10:14:01,145 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.80:5000
+2025-12-03 10:14:01,145 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-03 10:14:01,150 - werkzeug - INFO -  * Restarting with stat
+2025-12-03 10:14:02,329 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-12-03 10:14:02,329 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-12-03 10:14:02,329 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-12-03 10:14:02,329 - werkzeug - WARNING -  * Debugger is active!
+2025-12-03 10:14:02,329 - werkzeug - INFO -  * Debugger PIN: 958-108-213
+2025-12-03 10:14:09,081 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:14:09] "GET /ai/health HTTP/1.1" 200 -
+2025-12-03 10:14:09,081 - root - INFO - 📥 Requête matching: 1 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-12-03 10:14:09,081 - root - INFO - ✅ Matching IA terminé: 1 résultats générés
+2025-12-03 10:14:09,097 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:14:09] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-12-03 10:14:09,102 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:14:09] "[33mPOST /ai/analyze-profile HTTP/1.1[0m" 404 -
+2025-12-03 10:14:09,120 - root - INFO - 📥 Détection fraude: candidat 1
+2025-12-03 10:14:09,120 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:14:09] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-12-03 10:14:09,133 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-12-03 10:14:09,133 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:14:09] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-12-03 10:14:09,144 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:14:09] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-12-03 10:14:09,144 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:14:09] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-12-03 10:14:09,168 - root - INFO - 📥 Analyse par lot: 1 candidatures
+2025-12-03 10:14:09,168 - models.profile_analyzer - INFO - Début de l'analyse du profil...
+2025-12-03 10:14:09,168 - models.profile_analyzer - INFO - Analyse terminée avec succès.
+2025-12-03 10:14:09,168 - werkzeug - INFO - 127.0.0.1 - - [03/Dec/2025 10:14:09] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-12-03 10:14:19,170 - werkzeug - INFO -  * Detected change in 'C:\\Users\\arbih\\OneDrive\\Bureau\\smart_career_hub_ai\\app.py', reloading
+2025-12-03 10:14:19,329 - werkzeug - INFO -  * Restarting with stat
+2025-12-03 10:14:20,456 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-12-03 10:14:20,456 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-12-03 10:14:20,456 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-12-03 10:14:20,465 - werkzeug - WARNING -  * Debugger is active!
+2025-12-03 10:14:20,468 - werkzeug - INFO -  * Debugger PIN: 958-108-213
+2025-12-15 09:36:46,864 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-12-15 09:36:46,867 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-12-15 09:36:46,868 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-12-15 09:36:46,911 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.10.226.77:5000
+2025-12-15 09:36:46,911 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-15 09:36:46,912 - werkzeug - INFO -  * Restarting with stat
+2025-12-15 09:36:47,844 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-12-15 09:36:47,847 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-12-15 09:36:47,847 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-12-15 09:36:47,851 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 09:36:47,856 - werkzeug - INFO -  * Debugger PIN: 762-550-905
+2025-12-15 09:36:47,882 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-12-15 09:36:47,883 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 09:36:47] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-12-15 09:36:47,941 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 09:36:47] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-12-15 09:36:47,945 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 09:36:47] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-12-15 09:36:47,949 - root - INFO - 📥 Analyse par lot: 1 candidatures
+2025-12-15 09:36:47,949 - models.profile_analyzer - INFO - Début de l'analyse du profil...
+2025-12-15 09:36:47,950 - models.profile_analyzer - INFO - Analyse terminée avec succès.
+2025-12-15 09:36:47,950 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 09:36:47] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-12-15 09:39:45,326 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 09:39:45] "[33mGET / HTTP/1.1[0m" 404 -
+2025-12-15 09:39:45,384 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 09:39:45] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-15 09:42:21,297 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 09:42:21] "[33mGET /ai HTTP/1.1[0m" 404 -
+2025-12-15 09:58:42,020 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 09:58:42] "[33mGET /health HTTP/1.1[0m" 404 -
+2025-12-15 09:58:42,036 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 09:58:42] "[33mPOST /match-candidates HTTP/1.1[0m" 404 -
+2025-12-15 09:58:42,045 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 09:58:42] "[33mPOST /analyze-profile HTTP/1.1[0m" 404 -
+2025-12-15 09:58:42,050 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 09:58:42] "[33mPOST /detect-fraud HTTP/1.1[0m" 404 -
+2025-12-15 09:58:42,056 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 09:58:42] "[33mPOST /generate-report HTTP/1.1[0m" 404 -
+2025-12-15 09:58:42,061 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 09:58:42] "[33mPOST /analyze-skills HTTP/1.1[0m" 404 -
+2025-12-15 09:58:42,066 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 09:58:42] "[33mPOST /validate-data HTTP/1.1[0m" 404 -
+2025-12-15 09:58:42,072 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 09:58:42] "[33mPOST /batch-analysis HTTP/1.1[0m" 404 -
+2025-12-15 10:00:59,734 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:00:59] "GET /ai/health HTTP/1.1" 200 -
+2025-12-15 10:00:59,754 - root - INFO - 📥 Requête matching: 1 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-12-15 10:00:59,754 - root - INFO - ✅ Matching IA terminé: 1 résultats générés
+2025-12-15 10:00:59,754 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:00:59] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-12-15 10:00:59,766 - root - INFO - 📥 Analyse profil: candidat 1
+2025-12-15 10:00:59,766 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:00:59] "[31m[1mPOST /ai/analyze-profile HTTP/1.1[0m" 400 -
+2025-12-15 10:00:59,774 - root - INFO - 📥 Détection fraude: candidat 1
+2025-12-15 10:00:59,774 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:00:59] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-12-15 10:00:59,774 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-12-15 10:00:59,779 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:00:59] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-12-15 10:00:59,784 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:00:59] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-12-15 10:00:59,787 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:00:59] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-12-15 10:00:59,787 - root - INFO - 📥 Analyse par lot: 1 candidatures
+2025-12-15 10:00:59,794 - models.profile_analyzer - INFO - Début de l'analyse du profil...
+2025-12-15 10:00:59,794 - models.profile_analyzer - INFO - Analyse terminée avec succès.
+2025-12-15 10:00:59,794 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:00:59] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-12-15 10:22:35,323 - werkzeug - INFO -  * Detected change in 'C:\\Users\\arbih\\OneDrive\\Bureau\\smart_career_hub_ai\\models\\profile_analyzer.py', reloading
+2025-12-15 10:22:35,966 - werkzeug - INFO -  * Restarting with stat
+2025-12-15 10:22:37,746 - root - ERROR - ❌ Erreur lors de l'initialisation des modèles IA: unterminated string literal (detected at line 212) (profile_analyzer.py, line 212)
+2025-12-15 10:22:37,746 - root - ERROR - Traceback (most recent call last):
+  File "C:\Users\arbih\OneDrive\Bureau\smart_career_hub_ai\app.py", line 33, in <module>
+    from models.profile_analyzer import ProfileAnalyzer
+  File "C:\Users\arbih\OneDrive\Bureau\smart_career_hub_ai\models\profile_analyzer.py", line 212
+    if analysis['technical_skills'].get('specialization') == "FULL
+                                                             ^
+SyntaxError: unterminated string literal (detected at line 212)
+
+2025-12-15 10:51:00,135 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-12-15 10:51:00,135 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-12-15 10:51:00,135 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-12-15 10:51:00,173 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.10.226.77:5000
+2025-12-15 10:51:00,175 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-15 10:51:00,176 - werkzeug - INFO -  * Restarting with stat
+2025-12-15 10:51:00,402 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-12-15 10:51:00,405 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-12-15 10:51:00,405 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-12-15 10:51:00,415 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 10:51:00,418 - werkzeug - INFO -  * Debugger PIN: 762-550-905
+2025-12-15 10:51:50,785 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:51:50] "GET /ai/health HTTP/1.1" 200 -
+2025-12-15 10:51:50,908 - root - INFO - 📥 Requête matching: 1 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-12-15 10:51:50,908 - root - INFO - ✅ Matching IA terminé: 1 résultats générés
+2025-12-15 10:51:50,912 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:51:50] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-12-15 10:51:50,923 - root - INFO - 📥 Analyse profil: candidat 1
+2025-12-15 10:51:50,923 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:51:50] "[31m[1mPOST /ai/analyze-profile HTTP/1.1[0m" 400 -
+2025-12-15 10:51:50,939 - root - INFO - 📥 Détection fraude: candidat 1
+2025-12-15 10:51:50,940 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:51:50] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-12-15 10:51:50,946 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-12-15 10:51:50,947 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:51:50] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-12-15 10:51:50,951 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:51:50] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-12-15 10:51:50,960 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:51:50] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-12-15 10:51:50,966 - root - INFO - 📥 Analyse par lot: 1 candidatures
+2025-12-15 10:51:50,966 - models.profile_analyzer - INFO - Début de l'analyse du profil...
+2025-12-15 10:51:50,967 - models.profile_analyzer - INFO - Analyse terminée avec succès.
+2025-12-15 10:51:50,968 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:51:50] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-12-15 10:52:51,604 - werkzeug - INFO -  * Detected change in 'C:\\Users\\arbih\\OneDrive\\Bureau\\smart_career_hub_ai\\utils\\data_validation.py', reloading
+2025-12-15 10:52:51,694 - werkzeug - INFO -  * Restarting with stat
+2025-12-15 10:52:52,005 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-12-15 10:52:52,005 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-12-15 10:52:52,005 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-12-15 10:52:52,020 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 10:52:52,023 - werkzeug - INFO -  * Debugger PIN: 762-550-905
+2025-12-15 10:53:24,981 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:53:24] "GET /ai/health HTTP/1.1" 200 -
+2025-12-15 10:53:25,085 - root - INFO - 📥 Requête matching: 1 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-12-15 10:53:25,085 - root - INFO - ✅ Matching IA terminé: 1 résultats générés
+2025-12-15 10:53:25,089 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:53:25] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-12-15 10:53:25,101 - root - INFO - 📥 Analyse profil: candidat 1
+2025-12-15 10:53:25,101 - models.profile_analyzer - INFO - Début de l'analyse du profil...
+2025-12-15 10:53:25,102 - models.profile_analyzer - INFO - Analyse terminée avec succès.
+2025-12-15 10:53:25,102 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:53:25] "POST /ai/analyze-profile HTTP/1.1" 200 -
+2025-12-15 10:53:25,109 - root - INFO - 📥 Détection fraude: candidat 1
+2025-12-15 10:53:25,110 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:53:25] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-12-15 10:53:25,118 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-12-15 10:53:25,118 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:53:25] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-12-15 10:53:25,125 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:53:25] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-12-15 10:53:25,129 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:53:25] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-12-15 10:53:25,139 - root - INFO - 📥 Analyse par lot: 1 candidatures
+2025-12-15 10:53:25,139 - models.profile_analyzer - INFO - Début de l'analyse du profil...
+2025-12-15 10:53:25,139 - models.profile_analyzer - INFO - Analyse terminée avec succès.
+2025-12-15 10:53:25,139 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:53:25] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-12-15 10:53:29,395 - werkzeug - INFO -  * Detected change in 'C:\\Users\\arbih\\OneDrive\\Bureau\\smart_career_hub_ai\\utils\\data_validation.py', reloading
+2025-12-15 10:53:29,446 - werkzeug - INFO -  * Restarting with stat
+2025-12-15 10:53:29,675 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-12-15 10:53:29,683 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-12-15 10:53:29,683 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-12-15 10:53:29,684 - werkzeug - WARNING -  * Debugger is active!
+2025-12-15 10:53:29,695 - werkzeug - INFO -  * Debugger PIN: 762-550-905
+2025-12-15 10:54:04,769 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:54:04] "GET /ai/health HTTP/1.1" 200 -
+2025-12-15 10:54:04,794 - root - INFO - 📥 Requête matching: 1 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-12-15 10:54:04,795 - root - INFO - ✅ Matching IA terminé: 1 résultats générés
+2025-12-15 10:54:04,813 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:54:04] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-12-15 10:54:04,837 - root - INFO - 📥 Analyse profil: candidat 1
+2025-12-15 10:54:04,837 - models.profile_analyzer - INFO - Début de l'analyse du profil...
+2025-12-15 10:54:04,837 - models.profile_analyzer - INFO - Analyse terminée avec succès.
+2025-12-15 10:54:04,837 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:54:04] "POST /ai/analyze-profile HTTP/1.1" 200 -
+2025-12-15 10:54:04,845 - root - INFO - 📥 Détection fraude: candidat 1
+2025-12-15 10:54:04,845 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:54:04] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-12-15 10:54:04,863 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-12-15 10:54:04,864 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:54:04] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-12-15 10:54:04,879 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:54:04] "POST /ai/analyze-skills HTTP/1.1" 200 -
+2025-12-15 10:54:04,885 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:54:04] "POST /ai/validate-data HTTP/1.1" 200 -
+2025-12-15 10:54:04,900 - root - INFO - 📥 Analyse par lot: 1 candidatures
+2025-12-15 10:54:04,905 - models.profile_analyzer - INFO - Début de l'analyse du profil...
+2025-12-15 10:54:04,905 - models.profile_analyzer - INFO - Analyse terminée avec succès.
+2025-12-15 10:54:04,906 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 10:54:04] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-12-15 11:32:20,550 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 11:32:20] "OPTIONS /ai/analyze-profile HTTP/1.1" 200 -
+2025-12-15 11:32:20,758 - root - INFO - 📥 Analyse profil: candidat N/A
+2025-12-15 11:32:20,758 - models.profile_analyzer - INFO - Début de l'analyse du profil...
+2025-12-15 11:32:20,758 - models.profile_analyzer - INFO - Analyse terminée avec succès.
+2025-12-15 11:32:20,771 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 11:32:20] "POST /ai/analyze-profile HTTP/1.1" 200 -
+2025-12-15 11:34:44,795 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 11:34:44] "OPTIONS /ai/match-candidates HTTP/1.1" 200 -
+2025-12-15 11:34:45,059 - root - INFO - 📥 Requête matching: 1 candidats pour offre 'Developpeur Senior Java Spring Boot'
+2025-12-15 11:34:45,075 - root - INFO - ✅ Matching IA terminé: 1 résultats générés
+2025-12-15 11:34:45,089 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 11:34:45] "POST /ai/match-candidates HTTP/1.1" 200 -
+2025-12-15 11:35:31,241 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 11:35:31] "OPTIONS /ai/detect-fraud HTTP/1.1" 200 -
+2025-12-15 11:35:31,545 - root - INFO - 📥 Détection fraude: candidat 1
+2025-12-15 11:35:31,564 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 11:35:31] "POST /ai/detect-fraud HTTP/1.1" 200 -
+2025-12-15 11:35:49,336 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 11:35:49] "OPTIONS /ai/generate-report HTTP/1.1" 200 -
+2025-12-15 11:35:49,644 - root - INFO - 📥 Génération rapport: candidat 1 pour offre 1
+2025-12-15 11:35:49,651 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 11:35:49] "POST /ai/generate-report HTTP/1.1" 200 -
+2025-12-15 11:36:20,192 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 11:36:20] "[33mGET / HTTP/1.1[0m" 404 -
+2025-12-15 11:36:25,774 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 11:36:25] "[33mGET /ai HTTP/1.1[0m" 404 -
+2025-12-15 11:41:12,581 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 11:41:12] "GET /ai/health HTTP/1.1" 200 -
+2025-12-15 11:55:37,757 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 11:55:37] "OPTIONS /ai/batch-analysis HTTP/1.1" 200 -
+2025-12-15 11:55:38,016 - root - INFO - 📥 Analyse par lot: 1 candidatures
+2025-12-15 11:55:38,016 - models.profile_analyzer - INFO - Début de l'analyse du profil...
+2025-12-15 11:55:38,033 - models.profile_analyzer - INFO - Analyse terminée avec succès.
+2025-12-15 11:55:38,033 - werkzeug - INFO - 127.0.0.1 - - [15/Dec/2025 11:55:38] "POST /ai/batch-analysis HTTP/1.1" 200 -
+2025-12-17 11:52:43,755 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-12-17 11:52:43,760 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-12-17 11:52:43,761 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-12-17 11:52:43,843 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.160:5000
+2025-12-17 11:52:43,844 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-17 11:52:43,845 - werkzeug - INFO -  * Restarting with stat
+2025-12-17 11:52:44,205 - root - INFO - ✅ Tous les modèles IA ont été initialisés avec succès
+2025-12-17 11:52:44,207 - root - INFO - 🚀 Service IA Smart Career Hub démarré sur le port 5000
+2025-12-17 11:52:44,208 - root - INFO - 📊 Modèles chargés: CandidateMatcher=True, ProfileAnalyzer=True, FraudDetector=True, ReportGenerator=True
+2025-12-17 11:52:44,220 - werkzeug - WARNING -  * Debugger is active!
+2025-12-17 11:52:44,224 - werkzeug - INFO -  * Debugger PIN: 958-108-213
+2025-12-17 12:13:36,619 - werkzeug - INFO - 127.0.0.1 - - [17/Dec/2025 12:13:36] "GET /ai/health HTTP/1.1" 200 -
+2025-12-17 12:16:16,458 - werkzeug - INFO - 127.0.0.1 - - [17/Dec/2025 12:16:16] "GET /ai/health HTTP/1.1" 200 -

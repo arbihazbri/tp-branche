@@ -1,0 +1,16 @@
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+:root {
+  --bg: #f4f6fb;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  background: var(--bg);
+}
+
+.page {
+  padding: 16px;
+  box-sizing: border-box;
+}
